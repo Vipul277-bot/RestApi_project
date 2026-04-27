@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Veg Shop</h1>
+
+    <form onsubmit="handleSubmit(event)">
+        <label>Name:</label>
+        <input type="text" id="Name" class="Name" >
+        <br><br>
+        <label>Price:</label>
+        <input type="number" id="Price" class="Price">
+        <br><br>
+        <label>Quantity:</label>
+        <input type="number" id="Quantity" class="Quantity">
+        <br><br>
+
+        <button type="submit">Add to Shop</button>
+        <br><br>
+
+    </form>
+
+     <ul id="data" class="list"></ul>
+
+     <h3>Total Items: <span id="totalCount">0</span></h3>
+
+     <script src="index.js"></script>
+    
+</body>
+</html>
